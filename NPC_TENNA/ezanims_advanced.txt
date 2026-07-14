@@ -1,0 +1,6 @@
+--EZAnims advanced
+local anims = require("EZAnims")
+
+-- default: local example = anims:addBBModel(animations.bbmodel_name_here)
+
+local example = anims:addBBModel(animations.models.model)
